@@ -1,7 +1,7 @@
 name: Check
 
-# Every push to main (most of them the release workflows' feed updates) and every pull
-# request:
+# Every push to main (most of them the release workflows' feed updates), every pull
+# request and every merge-queue run:
 #
 # - `feeds`: every appcast is well-formed and every item carries what Sparkle needs,
 #   with its download on a GitHub Release; CNAME and .nojekyll are in place.
